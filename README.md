@@ -5,7 +5,7 @@ Iedereen op straat is een kabouter: een stuk kleiner en met een rode puntmuts.
 
 [![Gebruik deze uitbreiding](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-kabouters)
 
-Versie 1.0.0, 1 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 1 kB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -21,7 +21,7 @@ In `pack.json` staat van elk bestand de grootte en een controlegetal (SHA-256). 
 
 Staat er in `pack.json` een hoger nummer bij `versie`, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.
 
-`engineMin` (hier 2.4.2) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
+`engineMin` (hier 2.5.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
 
 Iedereen kan dit pakket toevoegen door in het spel `jwhengeveld/openworld-kabouters` in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in `aanbod.json` van de engine zet.
 
@@ -48,7 +48,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Everyone in the street is a gnome: much smaller and wearing a red pointed hat.
 
-Version 1.0.0, 1 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 1 kB. Made by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 

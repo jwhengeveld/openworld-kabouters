@@ -8,7 +8,7 @@
   "beschrijvingen": {
     "en": "Everyone in the street is a gnome: much smaller and wearing a red pointed hat."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.5.0",
   "maker": {
     "naam": "Jan Willem Hengeveld",
@@ -32,10 +32,6 @@
   "aantalBestanden": 1,
   "totaalBytes": 704,
   "bestanden": [
-    {
-      "pad": "uitbreiding.js",
-      "grootte": 704,
-      "hash": "9f621fb26ff6373071674a9c5bfa4a69f084236e7dcc7a5f12a70c9d76de6d71"
-    }
+    { "pad": "uitbreiding.js", "grootte": 704, "hash": "9f621fb26ff6373071674a9c5bfa4a69f084236e7dcc7a5f12a70c9d76de6d71" }
   ]
 }
